@@ -1,6 +1,6 @@
 {
-  "version": "18.0.6",
-  "pub_date": "2026-12-07T20:50:31.810Z",
+  "version": "18.0.7",
+  "pub_date": "2026-12-09T05:57:30.560Z",
   "platforms": {
     "linux-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMVB3SlhULzE3UFN5UnVBMEFoN0ZMVE9sTjF3UmJSWXdjMnJRVFNFT1VhTmdDSnpYK1VsaFZjcmI3ZkhBWi9ZYUs1MUd4YkFSTzZjL0docDdpMlRJMVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxOTE1MTM5CWZpbGU6S2FuZGlGb3JnZUlERV80LjguNl9hbWQ2NC5BcHBJbWFnZQpBRDNqTHFEdC9DTkJZNGFEMzloTkYvbzJwQ3lZZko3R2NkYmZsSFUyNUVhcURIcG8wUVpFNFJaVE55b2g3RDM1MGx6R3JjMjhmUU9GOGZpSFVzb0VEQT09Cg==",
@@ -10,26 +10,26 @@
       "notes": "KandiForge IDE v4.8.6"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMUFzZk4yU2poOHU3NWdscFlxK25mRzNIMkcwb3FJb2d0c0xoRTdBSUlwQ1ZwaUtMMHlZbGdOWUxyTTdRZFBnMUNhNUNZSVRESXpDU1NGWG9ydDh4WlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc0MzU3CWZpbGU6S2FuZGlGb3JnZUlERS5hcHAudGFyLmd6CjhHUjNqYy9FUnFITUtqWmZ6WmFPRXRmazExSkhJUGc4T0V0RFpKU3pqQjZDRGhPVGJZeEZZeGgrRE14ZjllZ1dGZE43Wkc2SlFCYVJXa2xPellJL0FnPT0K",
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.6-canary/KandiForgeIDE.app.tar.gz",
-      "version": "18.0.6",
-      "notes": "KandiForge IDE v18.0.6",
-      "pub_date": "2026-12-07T20:50:31.810Z"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMUU1ZVNKeUdhdUtMZFFTOGtLNTRSVU05VU9rODNrWG9EVC80UnRFVWpCdXc1MmdSWjhlNGlvcUpzZkFYRWVQVW5MOGJkQ28zdEorcXpnaTZxOUtjVkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1NTE0CWZpbGU6S2FuZGlGb3JnZUlERS5hcHAudGFyLmd6CkI5MHc1SmVSTTJyTHpJRFFmU0Y2V1lHZmFiYkFEcFlka2JJTGhUR042VmlGRHd1YkpOWUxCazhqakRCK2h5b0RQNitaMk9oVlNzeFBLeDhkdEI2S0FBPT0K",
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.7-canary/KandiForgeIDE.app.tar.gz",
+      "version": "18.0.7",
+      "notes": "KandiForge IDE v18.0.7",
+      "pub_date": "2026-12-09T05:57:30.560Z"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMUFzZk4yU2poOHU3NWdscFlxK25mRzNIMkcwb3FJb2d0c0xoRTdBSUlwQ1ZwaUtMMHlZbGdOWUxyTTdRZFBnMUNhNUNZSVRESXpDU1NGWG9ydDh4WlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc0MzU3CWZpbGU6S2FuZGlGb3JnZUlERS5hcHAudGFyLmd6CjhHUjNqYy9FUnFITUtqWmZ6WmFPRXRmazExSkhJUGc4T0V0RFpKU3pqQjZDRGhPVGJZeEZZeGgrRE14ZjllZ1dGZE43Wkc2SlFCYVJXa2xPellJL0FnPT0K",
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.6-canary/KandiForgeIDE.app.tar.gz",
-      "version": "18.0.6",
-      "notes": "KandiForge IDE v18.0.6",
-      "pub_date": "2026-12-07T20:50:31.810Z"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMUU1ZVNKeUdhdUtMZFFTOGtLNTRSVU05VU9rODNrWG9EVC80UnRFVWpCdXc1MmdSWjhlNGlvcUpzZkFYRWVQVW5MOGJkQ28zdEorcXpnaTZxOUtjVkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1NTE0CWZpbGU6S2FuZGlGb3JnZUlERS5hcHAudGFyLmd6CkI5MHc1SmVSTTJyTHpJRFFmU0Y2V1lHZmFiYkFEcFlka2JJTGhUR042VmlGRHd1YkpOWUxCazhqakRCK2h5b0RQNitaMk9oVlNzeFBLeDhkdEI2S0FBPT0K",
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.7-canary/KandiForgeIDE.app.tar.gz",
+      "version": "18.0.7",
+      "notes": "KandiForge IDE v18.0.7",
+      "pub_date": "2026-12-09T05:57:30.560Z"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMUhtOTVCMGRmc1FPczduNHVIYmZ3U3ZxUis0dFlNVFYwNE9ycW8yMzh3bFV6VnZBeGQ3aERYWHRETUlPTmlGaXRZNjZVSll1czRnQWlnTlNBNG5NM3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc2NDI2CWZpbGU6S2FuZGlGb3JnZUlERV8xOC4wLjZfeDY0LXNldHVwLmV4ZQpBczFlRmN3SlR4UGFueUtxNmY1bUNoT3JneTZlQnNOclpHNVB1UnhnYnZOUUxYUmx6WnBza2ZvcFpadG00RUxaRmpjMUdCZkJIWkRtd1lSUmlwaDdDQT09Cg==",
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.6-canary/KandiForgeIDE_18.0.6_x64-setup.exe",
-      "version": "18.0.6",
-      "notes": "KandiForge IDE v18.0.6",
-      "pub_date": "2026-12-07T20:50:31.810Z"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMUNpaXJEcDBoejNQdnRKQjBZVlBhaGt3VEtLNDUrMVZJNGdwMXJuNzJaN0duNGRMeVpuaTFhdllCU0VuMzNpeWh6U1A3bTNDbjNKMUduNU1ydTY2QkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1MzE0CWZpbGU6S2FuZGlGb3JnZUlERV8xOC4wLjdfeDY0LXNldHVwLmV4ZQpuOU4wTnptUFJ2U2xzZ09pNitUdHN1VWpVWTRiZitwNE80NEFybnY3Zi91djFmY1Y2SjNyS0h5QjR0L3JlRCt0eFlTSTF1MkswVGNNYzFNcm5nSXdEZz09Cg==",
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.7-canary/KandiForgeIDE_18.0.7_x64-setup.exe",
+      "version": "18.0.7",
+      "notes": "KandiForge IDE v18.0.7",
+      "pub_date": "2026-12-09T05:57:30.560Z"
     }
   },
-  "notes": "KandiForge IDE v18.0.6"
+  "notes": "KandiForge IDE v18.0.7"
 }
