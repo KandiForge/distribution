@@ -1,6 +1,6 @@
 {
-  "version": "18.0.8",
-  "pub_date": "2026-12-09T07:16:38.506Z",
+  "version": "18.0.9",
+  "pub_date": "2026-12-09T18:33:14.521Z",
   "platforms": {
     "linux": {
       "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v4.8.6-canary/KandiForgeIDE_4.8.6_amd64.AppImage",
@@ -9,16 +9,16 @@
       "pub_date": "2026-10-13T18:21:24.261Z"
     },
     "macos": {
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.8-canary/KandiForgeIDE_18.0.8_universal.dmg",
-      "filename": "KandiForgeIDE_18.0.8_universal.dmg",
-      "version": "18.0.8",
-      "pub_date": "2026-12-09T07:16:38.506Z"
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.9-canary/KandiForgeIDE_18.0.9_universal.dmg",
+      "filename": "KandiForgeIDE_18.0.9_universal.dmg",
+      "version": "18.0.9",
+      "pub_date": "2026-12-09T18:33:14.521Z"
     },
     "windows": {
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.8-canary/KandiForgeIDE_18.0.8_x64-setup.exe",
-      "filename": "KandiForgeIDE_18.0.8_x64-setup.exe",
-      "version": "18.0.8",
-      "pub_date": "2026-12-09T07:16:38.506Z"
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.9-canary/KandiForgeIDE_18.0.9_x64-setup.exe",
+      "filename": "KandiForgeIDE_18.0.9_x64-setup.exe",
+      "version": "18.0.9",
+      "pub_date": "2026-12-09T18:33:14.521Z"
     }
   }
 }
