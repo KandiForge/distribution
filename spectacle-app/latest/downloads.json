@@ -1,6 +1,6 @@
 {
-  "version": "18.0.12",
-  "pub_date": "2026-12-10T10:01:45.086Z",
+  "version": "18.0.13",
+  "pub_date": "2026-12-10T12:20:13.068Z",
   "platforms": {
     "linux": {
       "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v7.9.9-canary/SpectacleServer_7.9.9_amd64.AppImage",
@@ -9,16 +9,16 @@
       "pub_date": "2026-10-13T19:32:45.230Z"
     },
     "macos": {
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v18.0.12-canary/SpectacleServer_18.0.12_universal.dmg",
-      "filename": "SpectacleServer_18.0.12_universal.dmg",
-      "version": "18.0.12",
-      "pub_date": "2026-12-10T10:01:45.086Z"
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v18.0.13-canary/SpectacleServer_18.0.13_universal.dmg",
+      "filename": "SpectacleServer_18.0.13_universal.dmg",
+      "version": "18.0.13",
+      "pub_date": "2026-12-10T12:20:13.068Z"
     },
     "windows": {
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v18.0.12-canary/SpectacleServer_18.0.12_x64-setup.exe",
-      "filename": "SpectacleServer_18.0.12_x64-setup.exe",
-      "version": "18.0.12",
-      "pub_date": "2026-12-10T10:01:45.086Z"
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v18.0.13-canary/SpectacleServer_18.0.13_x64-setup.exe",
+      "filename": "SpectacleServer_18.0.13_x64-setup.exe",
+      "version": "18.0.13",
+      "pub_date": "2026-12-10T12:20:13.068Z"
     }
   }
 }
