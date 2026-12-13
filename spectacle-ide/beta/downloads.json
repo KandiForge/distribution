@@ -1,18 +1,18 @@
 {
-  "version": "18.0.14",
-  "pub_date": "2026-12-12T19:32:20.347Z",
+  "version": "18.0.15",
+  "pub_date": "2026-12-13T01:20:21.565Z",
   "platforms": {
     "macos": {
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.14-beta/KandiForgeIDE_18.0.14_universal.dmg",
-      "filename": "KandiForgeIDE_18.0.14_universal.dmg",
-      "version": "18.0.14",
-      "pub_date": "2026-12-12T19:32:20.347Z"
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.15-beta/KandiForgeIDE_18.0.15_universal.dmg",
+      "filename": "KandiForgeIDE_18.0.15_universal.dmg",
+      "version": "18.0.15",
+      "pub_date": "2026-12-13T01:20:21.565Z"
     },
     "windows": {
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.14-beta/KandiForgeIDE_18.0.14_x64-setup.exe",
-      "filename": "KandiForgeIDE_18.0.14_x64-setup.exe",
-      "version": "18.0.14",
-      "pub_date": "2026-12-12T19:32:20.347Z"
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-gui-v18.0.15-beta/KandiForgeIDE_18.0.15_x64-setup.exe",
+      "filename": "KandiForgeIDE_18.0.15_x64-setup.exe",
+      "version": "18.0.15",
+      "pub_date": "2026-12-13T01:20:21.565Z"
     }
   }
 }
