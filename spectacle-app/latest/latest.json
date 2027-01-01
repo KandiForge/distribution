@@ -1,6 +1,6 @@
 {
-  "version": "19.0.20",
-  "pub_date": "2026-12-31T07:56:56.834Z",
+  "version": "19.0.21",
+  "pub_date": "2027-01-01T03:33:07.529Z",
   "platforms": {
     "linux-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMVBFWmF6WlRZZXJ2eFF5aEJwVkhGc05rQVNEejByVW0rVGtNK1B4eWYvL1kvZ1JNRlhoMmVmaVZCWVlxVTk2bjVIQ1ZyUDFVdnBVMjdzLzdTMWZQTEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxOTE5NDUwCWZpbGU6U3BlY3RhY2xlU2VydmVyXzcuOS45X2FtZDY0LkFwcEltYWdlCXZlcnNpb246Ny45LjkKUkpvZGxvNk9uYVNxVEVvNmk5dnZsOSsyU1k5RjEwMVlVZ0lnbGtBdWJkR3hpNWlwa1VhTDMxU1NMaGpaV3RvQ0h6RUVqUDdwUmJuK0NveitoR090QXc9PQo=",
@@ -10,26 +10,26 @@
       "notes": "Spectacle Server v7.9.9"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMU5OMC9HYlQ1dkFKZXlRTWU1TXV1Z0ZxNkFJL0xCU2Jpd3ZXSHRRV0NOZ3VYem9zNGo2QjByd3h0OTV1amhVNUpKTFoyL0ZqUUhjNWNlMzFTTE1SVVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAzNzU4CWZpbGU6U3BlY3RhY2xlU2VydmVyLmFwcC50YXIuZ3oKVDluY2lYL2xoYnpCckcrcDBJckx4c1A3L24zU2Z5aWo5U3RZbERjei9mYjBkTzZobXlIbGl4SG8wYWRUdFNnTG5hTVhDb0t1NFhiUjRjZ3Z4UHk2Q0E9PQo=",
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v19.0.20-canary/SpectacleServer.app.tar.gz",
-      "version": "19.0.20",
-      "notes": "Spectacle Server v19.0.20",
-      "pub_date": "2026-12-31T07:56:56.834Z"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMVBZQXhHUDQ0R0pXTHhIZi9XS0M0aW9FV1FhUTdTdXVtbXhiaFZNM1FRSzBUVEJ5KzliUUNiSnJKZTMzbUtIbFIzRTBSUjN0aUNWcGg4MGVwY2c0QWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc0MTc4CWZpbGU6U3BlY3RhY2xlU2VydmVyLmFwcC50YXIuZ3oKRmVmTHR0REtoL05nMjJxMWZQNWhwdysvcTQ4NU9nNURVV2tNN2FBYlhnMCtyMUVEVGR5bjJ5bVJMQW5RQ0VhYk9BWnZ0TjQvYVgrTXdWSGowOEo3Q1E9PQo=",
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v19.0.21-canary/SpectacleServer.app.tar.gz",
+      "version": "19.0.21",
+      "notes": "Spectacle Server v19.0.21",
+      "pub_date": "2027-01-01T03:33:07.529Z"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMU5OMC9HYlQ1dkFKZXlRTWU1TXV1Z0ZxNkFJL0xCU2Jpd3ZXSHRRV0NOZ3VYem9zNGo2QjByd3h0OTV1amhVNUpKTFoyL0ZqUUhjNWNlMzFTTE1SVVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAzNzU4CWZpbGU6U3BlY3RhY2xlU2VydmVyLmFwcC50YXIuZ3oKVDluY2lYL2xoYnpCckcrcDBJckx4c1A3L24zU2Z5aWo5U3RZbERjei9mYjBkTzZobXlIbGl4SG8wYWRUdFNnTG5hTVhDb0t1NFhiUjRjZ3Z4UHk2Q0E9PQo=",
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v19.0.20-canary/SpectacleServer.app.tar.gz",
-      "version": "19.0.20",
-      "notes": "Spectacle Server v19.0.20",
-      "pub_date": "2026-12-31T07:56:56.834Z"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMVBZQXhHUDQ0R0pXTHhIZi9XS0M0aW9FV1FhUTdTdXVtbXhiaFZNM1FRSzBUVEJ5KzliUUNiSnJKZTMzbUtIbFIzRTBSUjN0aUNWcGg4MGVwY2c0QWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzc0MTc4CWZpbGU6U3BlY3RhY2xlU2VydmVyLmFwcC50YXIuZ3oKRmVmTHR0REtoL05nMjJxMWZQNWhwdysvcTQ4NU9nNURVV2tNN2FBYlhnMCtyMUVEVGR5bjJ5bVJMQW5RQ0VhYk9BWnZ0TjQvYVgrTXdWSGowOEo3Q1E9PQo=",
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v19.0.21-canary/SpectacleServer.app.tar.gz",
+      "version": "19.0.21",
+      "notes": "Spectacle Server v19.0.21",
+      "pub_date": "2027-01-01T03:33:07.529Z"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMUphNmhaTFRPQ244eTNOQ2V2SEloSStkWi9XVkx0Y2hDSXdSMk5zRStFeC83ODZDR1FpZVd6bHFyR3IyVTAxTEl6c1ExbVQ3akx1MmdFdk9PZ21laWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAzMTU2CWZpbGU6U3BlY3RhY2xlU2VydmVyXzE5LjAuMjBfeDY0LXNldHVwLmV4ZQorNXd6SDlOaE1HQ2lUNFVkdG5UQTRmTG1acDRrTVZGeFV2NExhM0pOc3dnTGpaVk1nTzhsaXZ5UENHTVgwU0VjNUJCTUdWcEs3V1RKVUUwL2RhZVBDZz09Cg==",
-      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v19.0.20-canary/SpectacleServer_19.0.20_x64-setup.exe",
-      "version": "19.0.20",
-      "notes": "Spectacle Server v19.0.20",
-      "pub_date": "2026-12-31T07:56:56.834Z"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcEdPZ0NSanpZMU5sTFNKdjM2cjdHMGJHMmo3ZlNSelp6VHNNWFpFN29DcW8wTk00RHhtMWQzbW9PSmlwaDIrM1pRaE9rTk8xalpFTXA3N3RxUTBPRGxpbGpqeHhpOVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzczODg2CWZpbGU6U3BlY3RhY2xlU2VydmVyXzE5LjAuMjFfeDY0LXNldHVwLmV4ZQpQZGk0aVhFT0hxblc1NXE5VlN3eCtITVRyamh6QjRxVUFTemhKUFhZUXZTY05oRWNjeW95dHlKUEZkaktWRndXajQvNnBoRHF3OTEyOHlCM25nM1JEQT09Cg==",
+      "url": "https://github.com/KandiForge/distribution/releases/download/spectacle-app-v19.0.21-canary/SpectacleServer_19.0.21_x64-setup.exe",
+      "version": "19.0.21",
+      "notes": "Spectacle Server v19.0.21",
+      "pub_date": "2027-01-01T03:33:07.529Z"
     }
   },
-  "notes": "Spectacle Server v19.0.20"
+  "notes": "Spectacle Server v19.0.21"
 }
